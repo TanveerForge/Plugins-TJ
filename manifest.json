@@ -1,6 +1,6 @@
 {
   "name": "TJ-Plugins",
-  "version": "1.0.93",
+  "version": "1.0.94",
   "description": "TJ-Plugins providers for Nuvio — Hindi, dubbed, Bollywood and world movies & series.",
   "author": "TJ-Plugins",
   "scrapers": [
@@ -33,7 +33,7 @@
       "id": "bingr",
       "name": "Bingr",
       "description": "Bingr (bingr.one) servers: Prism multi-audio (Hindi, Telugu, Tamil, English, French and more) up to 1080p, Edge, Nimbus and Citadel (Hindi, Tamil, Telugu, Kannada dubs), with subtitles. Hindi first; every link is checked.",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -214,7 +214,7 @@
       "id": "katdrama",
       "name": "KatDrama",
       "description": "KatDrama (new.katdrama.my): Korean and Chinese dramas and movies in Hindi, dual audio and English, from HubCloud and StreamTape (480p-1080p); every link is checked.",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -238,7 +238,7 @@
       "id": "katmoviehd",
       "name": "KatMovieHD",
       "description": "KatMovieHD — Hollywood & web series in Hindi dubbed / dual audio. Movies in every posted quality (StreamTape, HubCloud, GDFlix Instant / Drive), series with full episode lists and other seasons merged in. Links are checked before they are shown.",
-      "version": "1.0.22",
+      "version": "1.0.23",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -261,7 +261,7 @@
       "id": "kdmaza",
       "name": "KDMaza",
       "description": "KDMaza (kdramasmaza.net): Korean, Chinese and Turkish dramas, Korean movies and anime in Hindi/Urdu, from HubCloud and GDFlix; every link is checked.",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "tv"
@@ -283,7 +283,7 @@
       "id": "kmmovies",
       "name": "KMMovies",
       "description": "KMMovies (kmmovies.beer, new home of Khatrimaza): Bollywood, Hollywood, South, Hindi dubbed and dual-audio movies. Direct KMCLOUD files (R2 and Google Drive) up to 1080p, checked before they are shown.",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie"
@@ -369,7 +369,7 @@
       "id": "pikahd",
       "name": "PikaHD",
       "description": "PikaHD (new.pikahd.co): anime series and movies in Hindi, English and Japanese (dual audio), from HubCloud, GDFlix and StreamTape up to 1080p; every link is checked.",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -494,7 +494,7 @@
       "id": "ssrmovies",
       "name": "SSR Movies",
       "description": "SSR Movies (ssrmovies.surf) - Hindi dubbed and dual audio movies, Bollywood, Hollywood, web series, TV and WWE shows in 480p to 4K. Daily shows list every episode by date. Streams come from Watch (HLS), HubCloud, GDFlix and Direct-Cloud mirrors resolved to direct files.",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",

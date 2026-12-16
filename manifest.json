@@ -1,14 +1,14 @@
 {
   "name": "TJ-Plugins",
-  "version": "1.0.94",
+  "version": "1.0.95",
   "description": "TJ-Plugins providers for Nuvio — Hindi, dubbed, Bollywood and world movies & series.",
   "author": "TJ-Plugins",
   "scrapers": [
     {
       "id": "anihype",
       "name": "AniHype",
-      "description": "AniHype (anihype.sbs) anime servers: TryEmbed Japanese+English Sub and English Dub (1080p), Katana Sub (1080p), Uqload (Japanese + English audio), Orion (Japanese, English, Hindi, Tamil, Telugu, Malayalam, Kannada, French; HEVC) and Mikaza Hindi Dub, with English subtitles. TMDB titles are mapped to the right AniList season; every link is checked.",
-      "version": "1.0.14",
+      "description": "AniHype anime via Vidly (1080p HLS), Mikaza (Kira/Naoka Sub & Dub + Haiku Hindi Dub), TryEmbed, Katana, Uqload and Orion.",
+      "version": "1.0.16",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -32,8 +32,8 @@
     {
       "id": "bingr",
       "name": "Bingr",
-      "description": "Bingr (bingr.one) servers: Prism multi-audio (Hindi, Telugu, Tamil, English, French and more) up to 1080p, Edge, Nimbus and Citadel (Hindi, Tamil, Telugu, Kannada dubs), with subtitles. Hindi first; every link is checked.",
-      "version": "1.0.15",
+      "description": "Bingr via Vidly (multi-audio HLS with Hindi/English/international tracks up to 1080p) with fallback to Bingr servers.",
+      "version": "1.0.17",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -214,7 +214,7 @@
       "id": "katdrama",
       "name": "KatDrama",
       "description": "KatDrama (new.katdrama.my): Korean and Chinese dramas and movies in Hindi, dual audio and English, from HubCloud and StreamTape (480p-1080p); every link is checked.",
-      "version": "1.0.15",
+      "version": "1.0.17",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -238,7 +238,7 @@
       "id": "katmoviehd",
       "name": "KatMovieHD",
       "description": "KatMovieHD — Hollywood & web series in Hindi dubbed / dual audio. Movies in every posted quality (StreamTape, HubCloud, GDFlix Instant / Drive), series with full episode lists and other seasons merged in. Links are checked before they are shown.",
-      "version": "1.0.23",
+      "version": "1.0.25",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -261,7 +261,7 @@
       "id": "kdmaza",
       "name": "KDMaza",
       "description": "KDMaza (kdramasmaza.net): Korean, Chinese and Turkish dramas, Korean movies and anime in Hindi/Urdu, from HubCloud and GDFlix; every link is checked.",
-      "version": "1.0.13",
+      "version": "1.0.15",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "tv"
@@ -369,7 +369,7 @@
       "id": "pikahd",
       "name": "PikaHD",
       "description": "PikaHD (new.pikahd.co): anime series and movies in Hindi, English and Japanese (dual audio), from HubCloud, GDFlix and StreamTape up to 1080p; every link is checked.",
-      "version": "1.0.12",
+      "version": "1.0.14",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",
@@ -494,7 +494,7 @@
       "id": "ssrmovies",
       "name": "SSR Movies",
       "description": "SSR Movies (ssrmovies.surf) - Hindi dubbed and dual audio movies, Bollywood, Hollywood, web series, TV and WWE shows in 480p to 4K. Daily shows list every episode by date. Streams come from Watch (HLS), HubCloud, GDFlix and Direct-Cloud mirrors resolved to direct files.",
-      "version": "1.0.17",
+      "version": "1.0.19",
       "author": "TJ-Plugins",
       "supportedTypes": [
         "movie",

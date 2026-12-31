@@ -1,0 +1,31 @@
+{
+  "packageName": "com.movies4u.skystream",
+  "name": "Movies4u",
+  "version": 11,
+  "baseUrl": "https://movies4u.fly",
+  "domains": [
+    {
+      "name": "Movies4u (movies4u.fly)",
+      "url": "https://movies4u.fly"
+    }
+  ],
+  "description": "Bollywood, Hollywood, Hindi dubbed & South movies, web series and TV shows from Movies4u (movies4u.fly) — direct G-Direct / HubCloud / GDFlix files via mdrive.sbs",
+  "authors": [
+    "TJ-Plugins"
+  ],
+  "languages": [
+    "hi",
+    "en",
+    "ta",
+    "te",
+    "ml",
+    "kn",
+    "pa",
+    "ko"
+  ],
+  "categories": [
+    "Movies",
+    "Series"
+  ],
+  "isAdult": false
+}

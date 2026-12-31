@@ -1,0 +1,19 @@
+{
+  "name": "CineFreak",
+  "description": "CineFreak — Hindi, English, dual-audio movies, web series & K-Drama. Catalog and search from the site's own index, live domain auto-detected.",
+  "version": "1.0.0",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "m3u8",
+    "mp4"
+  ],
+  "logo": "https://www.google.com/s2/favicons?domain=cinefreak.ch&sz=128",
+  "contentLanguage": [
+    "hi",
+    "en",
+    "mal"
+  ]
+}

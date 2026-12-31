@@ -1,0 +1,18 @@
+{
+  "name": "Purstream",
+  "description": "Films and series in French (VF) / subtitled French (VOSTFR) / multi-language (MULTI) from purstream.art.",
+  "version": "1.0.0",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "mp4",
+    "m3u8"
+  ],
+  "logo": "https://i.postimg.cc/7L5shxmC/purstream.png",
+  "contentLanguage": [
+    "en",
+    "fr"
+  ]
+}

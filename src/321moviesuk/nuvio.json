@@ -1,0 +1,18 @@
+{
+  "name": "321Movies UK",
+  "description": "321Movies UK — movies & TV series from 321movies.xyz (the new home of 321movies.co.uk; TMDB catalog). Real HLS sources from the site's own player (Cascade, StreamAggregator, Surge, Movy…), each probed before it is offered; Hindi audio first.",
+  "version": "1.0.1",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "m3u8",
+    "mp4"
+  ],
+  "logo": "https://www.google.com/s2/favicons?domain=321movies.pro&sz=128",
+  "contentLanguage": [
+    "en",
+    "hi"
+  ]
+}

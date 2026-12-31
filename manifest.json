@@ -1,9 +1,31 @@
 {
   "name": "TJ-Plugins",
-  "version": "1.0.97",
+  "version": "1.0.101",
   "description": "TJ-Plugins providers for Nuvio — Hindi, dubbed, Bollywood and world movies & series.",
   "author": "TJ-Plugins",
   "scrapers": [
+    {
+      "id": "321moviesuk",
+      "name": "321Movies UK",
+      "description": "321Movies UK — movies & TV series from 321movies.xyz (the new home of 321movies.co.uk; TMDB catalog). Real HLS sources from the site's own player (Cascade, StreamAggregator, Surge, Movy…), each probed before it is offered; Hindi audio first.",
+      "version": "1.0.1",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/321moviesuk.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=321movies.pro&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
     {
       "id": "anihype",
       "name": "AniHype",
@@ -51,6 +73,50 @@
         "ta",
         "te",
         "kn"
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "Castle — multi-language movies & series provider (imported built provider, upstream v2.0.0, verified in the TJ harness).",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/castle.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/0NvGzFyK/castle.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "cinefreak",
+      "name": "CineFreak",
+      "description": "CineFreak — Hindi, English, dual-audio movies, web series & K-Drama. Catalog and search from the site's own index, live domain auto-detected.",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinefreak.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinefreak.ch&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "mal"
       ]
     },
     {
@@ -301,6 +367,34 @@
       ]
     },
     {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "description": "Bollywood, Hollywood, Hindi dubbed & South movies, web series and TV shows from Movies4u (movies4u.fly) — direct G-Direct / HubCloud / GDFlix files via mdrive.sbs",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movies4u.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=movies4u.fly&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ml",
+        "kn",
+        "pa",
+        "ko"
+      ]
+    },
+    {
       "id": "movieshubhd",
       "name": "MoviesHubHD",
       "description": "MoviesHubHD (movieshubhd.com) player network: Hindi + English tracks, multi-audio, up to 4K, with subtitles where available. Hindi first; every link is checked.",
@@ -323,6 +417,28 @@
       ]
     },
     {
+      "id": "movix",
+      "name": "Movix VF",
+      "description": "Movies and TV series in English & French (dubbed/subtitled)",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/XYrPQm87/movix.png",
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
       "id": "net77",
       "name": "Net77",
       "description": "Net77 (net77.cc, the original NetMirror): Netflix, Prime Video and JioHotstar titles in every audio language they have (Hindi, English, Tamil, Telugu, Korean, Japanese...), 1080p HLS with English subtitles.",
@@ -338,6 +454,28 @@
         "m3u8"
       ],
       "logo": "https://www.google.com/s2/favicons?domain=net77.cc&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "NetMirror (netmirror.center) - Netflix-style catalog: Bollywood, Hollywood, Anime and Reality TV, heavy on Hindi content. Direct files per title/episode (up to 1080p) with English subtitles where available. Every link is checked before it is shown; working links come first.",
+      "version": "1.0.1",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/netmirror.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=netmirror.fast&sz=128",
       "contentLanguage": [
         "en",
         "hi"
@@ -411,6 +549,28 @@
         "te",
         "ml",
         "kn"
+      ]
+    },
+    {
+      "id": "purstream",
+      "name": "Purstream",
+      "description": "Films and series in French (VF) / subtitled French (VOSTFR) / multi-language (MULTI) from purstream.art.",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/purstream.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/7L5shxmC/purstream.png",
+      "contentLanguage": [
+        "en",
+        "fr"
       ]
     },
     {

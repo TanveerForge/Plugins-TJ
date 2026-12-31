@@ -1,0 +1,24 @@
+{
+  "name": "Movies4u",
+  "description": "Bollywood, Hollywood, Hindi dubbed & South movies, web series and TV shows from Movies4u (movies4u.fly) — direct G-Direct / HubCloud / GDFlix files via mdrive.sbs",
+  "version": "1.0.0",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "m3u8",
+    "mp4"
+  ],
+  "logo": "https://www.google.com/s2/favicons?domain=movies4u.fly&sz=128",
+  "contentLanguage": [
+    "hi",
+    "en",
+    "ta",
+    "te",
+    "ml",
+    "kn",
+    "pa",
+    "ko"
+  ]
+}

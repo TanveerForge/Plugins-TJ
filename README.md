@@ -2,9 +2,9 @@
 
 # TJ-Plugins for Nuvio
 
-**25 streaming providers for Nuvio — movies, series, anime and Asian dramas, on phone and TV.**
+**38 streaming providers for Nuvio — movies, series, anime and Asian dramas, on phone and TV.**
 
-[![Providers](https://img.shields.io/badge/providers-25-6f42c1?style=flat-square)](#providers)
+[![Providers](https://img.shields.io/badge/providers-38-6f42c1?style=flat-square)](#providers)
 [![Phone + TV](https://img.shields.io/badge/Nuvio-phone_%26_TV-2ea44f?style=flat-square)](#compatibility)
 [![SkyStream](https://img.shields.io/badge/also_for-SkyStream-f59e0b?style=flat-square)](https://github.com/Skywave22/TJ-Plugins)
 
@@ -52,6 +52,11 @@ Each provider is the matching [TJ-Plugins](https://github.com/Skywave22/TJ-Plugi
 | **MoviesHubHD** | VidNest player network (Delta, Zeta, Alfa, Beta, Catflix…): Hindi + English, multi-audio, up to 4K | ✅ | ✅ |
 | **FMovies** | MoviesAPI multi-quality HLS with subtitles (limited catalogue — its VidLove backup is offline) | ✅ | ✅ |
 | **ZXCStream** | Ad-free Main Server (vidstuck): Orion original audio + Hindi dub up to 1080p, Atlas, Daedalus, with subtitles | ✅ | ✅ |
+| **321MoviesUK** | TMDB catalogue of movies & series with HLS sources from the site's player | ✅ | ✅ |
+| **Castle** | Multi-language movies & series | ✅ | ✅ |
+| **Movix VF** | Movies and series in English & French (dubbed/subtitled) | ✅ | ✅ |
+| **Purstream** | Films and series in French (VF / VOSTFR / MULTI) | ✅ | ✅ |
+| **Torrentio** | Torrent streaming — add a debrid service in its settings for direct playable links; without debrid it returns magnet results | ✅ | ✅ |
 
 ### 🇮🇳 Hindi & Bollywood
 
@@ -61,6 +66,12 @@ Each provider is the matching [TJ-Plugins](https://github.com/Skywave22/TJ-Plugi
 | **SSR Movies** | Hindi dubbed / dual audio movies in 480p–4K — Watch HLS, HubCloud, GDFlix | ✅ | ✅ |
 | **KMMovies** | Bollywood, Hollywood, South, Hindi dubbed and dual-audio movies from kmmovies.beer — direct files up to 1080p | ✅ | ❌ |
 | **HiCine** | Hollywood, Bollywood, K-Drama and anime, dual audio Hindi, up to 1080p — FSL, PixelDrain and more | ✅ | ✅ |
+| **MoviesDrive** | Hindi-dubbed & multi-audio movies and complete season packs — HubCloud file links by quality | ✅ | ✅ |
+| **Movies4u** | Bollywood, Hollywood, South movies and web series — direct file links | ✅ | ✅ |
+| **CineFreak** | Hindi, English & dual-audio movies, web series and K-Drama (the site may ask for a human check that Nuvio cannot pass) | ✅ | ✅ |
+| **DesiFlix** | Bollywood, Hollywood and South Indian movies in dual language | ✅ | ✅ |
+| **DahmerMovies** | Movies & series file lists by title/year — BluRay/WEB-DL, multi-audio | ✅ | ✅ |
+| **MovieBlast** | Hindi, Tamil, Telugu & English movies/series in multiple qualities | ✅ | ✅ |
 
 ### 🍥 Anime
 
@@ -84,6 +95,7 @@ Each provider is the matching [TJ-Plugins](https://github.com/Skywave22/TJ-Plugi
 | Provider | What you get | Movies | Series |
 |---|---|:-:|:-:|
 | **Net77** | Netflix, Prime Video and JioHotstar titles — one 1080p link per title with every audio language it has, plus subtitles. Takes about 40 s (NetMirror's own check) | ✅ | ✅ |
+| **NetMirror** | Netflix-style catalogue: Bollywood, Hollywood, anime and reality TV, heavy on Hindi content — direct files (may be Cloudflare-blocked on some networks) | ✅ | ✅ |
 
 > **Best all-round start:** **Cinezo**, **ScreenScape** and **Nxsha** cover most popular titles with Hindi audio first. Add **AniHype** for anime and **KatDrama** for K-dramas.
 
@@ -98,6 +110,8 @@ Each provider is the matching [TJ-Plugins](https://github.com/Skywave22/TJ-Plugi
 | **All providers except Net77** | ✅ | ✅ |
 | **Net77** | ✅ | ❌ *(TV runtime has no session store for its check)* |
 
+The newest providers (321MoviesUK, Castle, Movix VF, Purstream, MoviesDrive, DahmerMovies, DesiFlix, MovieBlast, Torrentio, CineFreak, Movies4u, NetMirror) are verified on the phone runtime; TV verification is rolling out.
+
 **On TV, providers are slower.** Nuvio TV runs a provider's requests one at a time, so a provider that takes 4–15 s on a phone takes about 18–33 s on TV (Cinezo, ScreenScape). To stay inside the app's 60 s limit:
 
 - providers stop making new requests after **32 s**, so they always finish in time;
@@ -111,6 +125,8 @@ Each provider is the matching [TJ-Plugins](https://github.com/Skywave22/TJ-Plugi
 - **Hindi and the best quality come first** in the stream list where a provider offers a choice.
 - **A provider showing nothing** usually means the site moved or is down — refresh the repository for an update.
 - **GDFlix / HubCloud** files play in Nuvio; desktop tools may meet a Cloudflare check instead.
+- **Torrentio** returns magnet links unless you configure a debrid service in its settings — with debrid it gives direct, playable links.
+- **DahmerMovies, DesiFlix and MovieBlast** are served by file CDNs that refuse some networks; if they show nothing, it is usually the CDN blocking the connection, not a provider bug.
 
 ---
 

@@ -1,0 +1,20 @@
+{
+  "name": "Torrentio",
+  "description": "Torrentio – torrent streaming for movies & series. Supports optional debrid services (configure in provider settings for direct playable links; without debrid, returns magnet results).",
+  "version": "1.0.0",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "mp4",
+    "mkv",
+    "m3u8"
+  ],
+  "logo": "https://i.postimg.cc/ZRYTCy0T/torrentio.png",
+  "contentLanguage": [
+    "en",
+    "hi"
+  ],
+  "hasSettings": true
+}

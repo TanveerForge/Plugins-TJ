@@ -1,7 +1,7 @@
 {
   "name": "Bingr",
   "description": "Bingr via Vidly (multi-audio HLS with Hindi/English/international tracks up to 1080p) with fallback to Bingr servers.",
-  "version": "1.0.17",
+  "version": "1.0.19",
   "supportedTypes": [
     "movie",
     "tv"

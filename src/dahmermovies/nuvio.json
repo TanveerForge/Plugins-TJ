@@ -1,0 +1,20 @@
+{
+  "name": "DahmerMovies",
+  "description": "DahmerMovies \u2014 movies & series file lists by title/year (BluRay/WEB-DL, multi-audio). Imported from michat88/nuvio-providers and adapted; verified returning real links in the TJ harness.",
+  "version": "1.0.0",
+  "supportedTypes": [
+    "movie",
+    "tv"
+  ],
+  "formats": [
+    "mkv",
+    "mp4"
+  ],
+  "logo": "https://www.google.com/s2/favicons?domain=a.111477.xyz&sz=128",
+  "contentLanguage": [
+    "en",
+    "hi",
+    "ta",
+    "te"
+  ]
+}

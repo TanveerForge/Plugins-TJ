@@ -1,6 +1,6 @@
 {
   "name": "TJ-Plugins",
-  "version": "1.0.101",
+  "version": "1.0.119",
   "description": "TJ-Plugins providers for Nuvio — Hindi, dubbed, Bollywood and world movies & series.",
   "author": "TJ-Plugins",
   "scrapers": [
@@ -186,6 +186,30 @@
       ]
     },
     {
+      "id": "dahmermovies",
+      "name": "DahmerMovies",
+      "description": "DahmerMovies — movies & series file lists by title/year (BluRay/WEB-DL, multi-audio). Imported from michat88/nuvio-providers and adapted; verified returning real links in the TJ harness.",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dahmermovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=a.111477.xyz&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
       "id": "desidubanime",
       "name": "DesiDubAnime",
       "description": "Hindi, Tamil, Telugu and multi-audio dubbed anime series and movies (Naruto, Demon Slayer, Attack on Titan, Jujutsu Kaisen and more), HLS with English subtitles. Each site season is matched to its TMDB season.",
@@ -205,6 +229,29 @@
         "hi",
         "ta",
         "te"
+      ]
+    },
+    {
+      "id": "desiflix",
+      "name": "DesiFlix",
+      "description": "Bollywood, Hollywood, and South Indian movies, in Dual Language",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/desiflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/Vvs4fmwM/desiflix.png",
+      "contentLanguage": [
+        "en",
+        "hi"
       ]
     },
     {
@@ -367,6 +414,31 @@
       ]
     },
     {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "description": "MovieBlast - Hindi, Tamil, Telugu & English Movies/Series with multi-quality streams",
+      "version": "1.0.0",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movieblast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/qqkLSyhN/movieblast.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ]
+    },
+    {
       "id": "movies4u",
       "name": "Movies4u",
       "description": "Bollywood, Hollywood, Hindi dubbed & South movies, web series and TV shows from Movies4u (movies4u.fly) — direct G-Direct / HubCloud / GDFlix files via mdrive.sbs",
@@ -392,6 +464,28 @@
         "kn",
         "pa",
         "ko"
+      ]
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "MoviesDrive — Hindi-dubbed & multi-audio movies and complete season packs (HubCloud file links by quality). Native TJ provider; verified in the TJ harness.",
+      "version": "1.0.6",
+      "author": "TJ-Plugins",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesdrive.cyou&sz=128",
+      "contentLanguage": [
+        "hi",
+        "en"
       ]
     },
     {
